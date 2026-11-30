@@ -3964,3 +3964,6 @@ msgstr "%{value} GB"
 msgid "%{value} TB"
 msgstr "%{value} TB"
 
+msgid "Clear search"
+msgstr "Zoekopdracht wissen"
+

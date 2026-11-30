@@ -3157,3 +3157,6 @@ msgstr ""
 
 msgid "%{value} TB"
 msgstr ""
+
+msgid "Clear search"
+msgstr ""

@@ -4048,3 +4048,6 @@ msgstr "%{value} GB"
 msgid "%{value} TB"
 msgstr "%{value} TB"
 
+msgid "Clear search"
+msgstr "Suche löschen"
+
