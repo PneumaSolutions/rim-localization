@@ -2015,7 +2015,7 @@ msgid "Backspace"
 msgstr "Backspace"
 
 msgid "Chat"
-msgstr "Gatto"
+msgstr "Chat"
 
 msgid "Chat message"
 msgstr "Messaggio in chat"
@@ -2439,13 +2439,13 @@ msgid "Search groups"
 msgstr "Cerca gruppi"
 
 msgid "Search machines"
-msgstr "Motori di ricerca"
+msgstr "Cerca macchine"
 
 msgid "Select All"
 msgstr "Seleziona tutto"
 
 msgid "Self"
-msgstr "Sé"
+msgstr "Personale"
 
 msgid "Send Clipboard to Target"
 msgstr "Invia il contenuto degli appunti alla destinazione"

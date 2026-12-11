@@ -1998,7 +1998,7 @@ msgid "Backspace"
 msgstr "Backspace"
 
 msgid "Chat"
-msgstr "Gato"
+msgstr "Bate-papo"
 
 msgid "Chat message"
 msgstr "Mensagem no chat"
@@ -2424,13 +2424,13 @@ msgid "Search groups"
 msgstr "Pesquisar grupos"
 
 msgid "Search machines"
-msgstr "Mecanismos de busca"
+msgstr "Buscar máquinas"
 
 msgid "Select All"
 msgstr "Selecionar tudo"
 
 msgid "Self"
-msgstr "Eu"
+msgstr "Própria"
 
 msgid "Send Clipboard to Target"
 msgstr "Enviar a área de transferência para o destino"

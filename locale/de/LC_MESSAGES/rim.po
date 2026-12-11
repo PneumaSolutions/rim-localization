@@ -2049,7 +2049,7 @@ msgid "Backspace"
 msgstr "Backspace"
 
 msgid "Chat"
-msgstr "Katze"
+msgstr "Chat"
 
 msgid "Chat message"
 msgstr "Chat-Nachricht"
@@ -2476,13 +2476,13 @@ msgid "Search groups"
 msgstr "Gruppen suchen"
 
 msgid "Search machines"
-msgstr "Suchmaschinen"
+msgstr "Maschinen durchsuchen"
 
 msgid "Select All"
 msgstr "Alles auswählen"
 
 msgid "Self"
-msgstr "Selbst"
+msgstr "Eigene"
 
 msgid "Send Clipboard to Target"
 msgstr "Zwischenablage an Ziel senden"

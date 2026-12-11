@@ -2002,7 +2002,7 @@ msgid "Backspace"
 msgstr "Retroceso"
 
 msgid "Chat"
-msgstr "Gato"
+msgstr "Chat"
 
 msgid "Chat message"
 msgstr "Mensaje de chat"
@@ -2428,13 +2428,13 @@ msgid "Search groups"
 msgstr "Buscar grupos"
 
 msgid "Search machines"
-msgstr "Motores de búsqueda"
+msgstr "Buscar máquinas"
 
 msgid "Select All"
 msgstr "Seleccionar todo"
 
 msgid "Self"
-msgstr "Uno mismo"
+msgstr "Propia"
 
 msgid "Send Clipboard to Target"
 msgstr "Enviar el contenido del portapapeles al destino"

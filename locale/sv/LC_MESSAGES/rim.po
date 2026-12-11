@@ -1964,7 +1964,7 @@ msgid "Backspace"
 msgstr "Backspace"
 
 msgid "Chat"
-msgstr "Katt"
+msgstr "Chatt"
 
 msgid "Chat message"
 msgstr "Chatmeddelande"
@@ -2383,13 +2383,13 @@ msgid "Search groups"
 msgstr "Sökgrupper"
 
 msgid "Search machines"
-msgstr "Sökmotorer"
+msgstr "Sök maskiner"
 
 msgid "Select All"
 msgstr "Markera allt"
 
 msgid "Self"
-msgstr "Själv"
+msgstr "Egen"
 
 msgid "Send Clipboard to Target"
 msgstr "Skicka innehållet i urklipp till mål"
