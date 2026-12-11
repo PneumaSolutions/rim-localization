@@ -2482,13 +2482,13 @@ msgid "Search groups"
 msgstr "Rechercher des groupes"
 
 msgid "Search machines"
-msgstr "Moteurs de recherche"
+msgstr "Rechercher des machines"
 
 msgid "Select All"
 msgstr "Tout sélectionner"
 
 msgid "Self"
-msgstr "Soi"
+msgstr "Personnelle"
 
 msgid "Send Clipboard to Target"
 msgstr "Envoyer le contenu du presse-papiers vers la cible"

@@ -1673,7 +1673,7 @@ msgid "Backspace"
 msgstr "バックスペース"
 
 msgid "Chat"
-msgstr "猫"
+msgstr "チャット"
 
 msgid "Chat message"
 msgstr "チャットメッセージ"
@@ -2080,13 +2080,13 @@ msgid "Search groups"
 msgstr "グループを検索"
 
 msgid "Search machines"
-msgstr "検索エンジン"
+msgstr "マシンを検索"
 
 msgid "Select All"
 msgstr "すべて選択"
 
 msgid "Self"
-msgstr "自己"
+msgstr "自分"
 
 msgid "Send Clipboard to Target"
 msgstr "クリップボードの内容をターゲットに送信"

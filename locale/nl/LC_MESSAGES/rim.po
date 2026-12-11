@@ -2000,7 +2000,7 @@ msgid "Backspace"
 msgstr "Backspace"
 
 msgid "Chat"
-msgstr "Kat"
+msgstr "Chat"
 
 msgid "Chat message"
 msgstr "Chatbericht"
@@ -2426,13 +2426,13 @@ msgid "Search groups"
 msgstr "Zoekgroepen"
 
 msgid "Search machines"
-msgstr "Zoekmachines"
+msgstr "Machines zoeken"
 
 msgid "Select All"
 msgstr "Alles selecteren"
 
 msgid "Self"
-msgstr "Zelf"
+msgstr "Eigen"
 
 msgid "Send Clipboard to Target"
 msgstr "Klembord naar bestemming verzenden"
