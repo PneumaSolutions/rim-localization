@@ -3416,3 +3416,406 @@ msgstr "%{value} TB"
 msgid "Clear search"
 msgstr "検索をクリア"
 
+msgid "%{count} items were left out: %{list}"
+msgstr "%{count} 個の項目が除外されました: %{list}"
+
+msgid "%{count} items were left out: %{names}"
+msgstr "%{count} 個の項目が除外されました: %{names}"
+
+msgid "%{first} plus %{second}"
+msgstr "%{first} プラス %{second}"
+
+msgid "%{message} %{count} items were also left out: %{list}"
+msgstr "%{message} さらに %{count} 個の項目が除外されました: %{list}"
+
+msgid "%{message} 1 item was also left out: %{list}"
+msgstr "%{message} さらに 1 個の項目が除外されました: %{list}"
+
+msgid "%{name} added to Shortcuts"
+msgstr "%{name} をショートカットに追加しました"
+
+msgid "%{name} removed from Shortcuts"
+msgstr "%{name} をショートカットから削除しました"
+
+msgid "%{position} of %{count}"
+msgstr "%{count} 個中 %{position} 個目"
+
+msgid "1 item was left out: %{list}"
+msgstr "1 個の項目が除外されました: %{list}"
+
+msgid "1 item was left out: %{names}"
+msgstr "1 個の項目が除外されました: %{names}"
+
+msgid "A drive or volume cannot be deleted."
+msgstr "ドライブまたはボリュームは削除できません。"
+
+msgid "Actions"
+msgstr "アクション"
+
+msgid "Add a key from another group to fill this."
+msgstr "ここを埋めるには、別のグループからキーを追加してください。"
+
+msgid "Add from Files…"
+msgstr "「ファイル」から追加…"
+
+msgid "Add to Shortcuts"
+msgstr "ショートカットに追加"
+
+msgid "Adding it to Shortcuts does not send it."
+msgstr "ショートカットに追加しても送信はされません。"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "An item cannot go to the Recycle Bin or Trash there."
+msgstr "その場所では項目をごみ箱に移動できません。"
+
+msgid "another item has the same name"
+msgstr "別の項目が同じ名前です"
+
+msgid "Applications Key"
+msgstr "アプリケーションキー"
+
+msgid "Are you sure you don't want to save this shortcut?"
+msgstr "このショートカットを保存しなくてよろしいですか？"
+
+msgid "Backslash"
+msgstr "バックスラッシュ"
+
+msgid "Backtick"
+msgstr "バッククォート"
+
+msgid "Basic Keys"
+msgstr "基本キー"
+
+msgid "Caps lock"
+msgstr "Caps Lock"
+
+msgid "Choose a folder on this device"
+msgstr "このデバイスのフォルダを選択"
+
+msgid "Choose a folder on this device to copy files into."
+msgstr "ファイルのコピー先となる、このデバイス上のフォルダを選択してください。"
+
+msgid "Choose modifiers and a key, then send it once or save it."
+msgstr "修飾キーとキーを選び、1 回送信するか保存してください。"
+
+msgid "Close touch keyboard"
+msgstr "タッチキーボードを閉じる"
+
+msgid "Collapsed"
+msgstr "折りたたみ済み"
+
+msgid "Combination"
+msgstr "組み合わせ"
+
+msgid "Comma"
+msgstr "カンマ"
+
+msgid ""
+"Copied %{count} items. Move to this device's list and press "
+"%{pasteShortcut} to paste."
+msgstr "%{count} 個の項目をコピーしました。このデバイスの一覧に移動し、%{pasteShortcut}を押して貼り付けてください。"
+
+msgid "Copied %{count} items. Switch to the remote computer's list and paste."
+msgstr "%{count} 個の項目をコピーしました。リモートコンピュータの一覧に切り替えて貼り付けてください。"
+
+msgid "Copied %{count} items. Switch to this device's list and paste."
+msgstr "%{count} 個の項目をコピーしました。このデバイスの一覧に切り替えて貼り付けてください。"
+
+msgid ""
+"Copied %{name}. Move to this device's list and press %{pasteShortcut} to "
+"paste."
+msgstr "%{name}をコピーしました。このデバイスの一覧に移動し、%{pasteShortcut}を押して貼り付けてください。"
+
+msgid "Copied %{name}. Switch to the remote computer's list and paste."
+msgstr "%{name}をコピーしました。リモートコンピュータの一覧に切り替えて貼り付けてください。"
+
+msgid "Copied %{name}. Switch to this device's list and paste."
+msgstr "%{name}をコピーしました。このデバイスの一覧に切り替えて貼り付けてください。"
+
+msgid "Custom Combination"
+msgstr "カスタムの組み合わせ"
+
+msgid "Deleted %{count} items."
+msgstr "%{count} 個の項目を削除しました。"
+
+msgid "Deleted %{deleted_count} of %{total_count} items."
+msgstr "%{total_count} 個中 %{deleted_count} 個の項目を削除しました。"
+
+msgid "Deleted %{deleted} of %{count} items. The rest were not: %{why}"
+msgstr "%{count} 個中 %{deleted} 個の項目を削除しました。残りは削除されませんでした: %{why}"
+
+msgid "Deleted 1 item."
+msgstr "1 個の項目を削除しました。"
+
+msgid "Deselect"
+msgstr "選択解除"
+
+msgid "Discard"
+msgstr "破棄"
+
+msgid "Discard this combination?"
+msgstr "この組み合わせを破棄しますか？"
+
+msgid "Down arrow"
+msgstr "下矢印"
+
+msgid "Equals"
+msgstr "イコール"
+
+msgid "Expanded"
+msgstr "展開済み"
+
+msgid "File browser closed"
+msgstr "ファイルブラウザを閉じました"
+
+msgid ""
+"File browsing was turned off on the remote computer, so the file browser "
+"closed."
+msgstr "リモートコンピュータでファイルの閲覧がオフにされたため、ファイルブラウザを閉じました。"
+
+msgid "it could not be read"
+msgstr "読み取れませんでした"
+
+msgid "it has no usable name"
+msgstr "使用できる名前がありません"
+
+msgid "It has not been sent or saved."
+msgstr "送信も保存もされていません。"
+
+msgid "it is a link"
+msgstr "リンクです"
+
+msgid "it is nested too deeply"
+msgstr "階層が深すぎます"
+
+msgid "Items deleted on this device cannot be recovered."
+msgstr "このデバイスで削除した項目は復元できません。"
+
+msgid "its contents could not be read: %{message}"
+msgstr "内容を読み取れませんでした: %{message}"
+
+msgid "its name contains a control character"
+msgstr "名前に制御文字が含まれています"
+
+msgid "its name contains a path separator"
+msgstr "名前にパス区切り文字が含まれています"
+
+msgid "its name is too long"
+msgstr "名前が長すぎます"
+
+msgid "Keep Editing"
+msgstr "編集を続ける"
+
+msgid "Keys"
+msgstr "キー"
+
+msgid "Left arrow"
+msgstr "左矢印"
+
+msgid "Left bracket"
+msgstr "左角かっこ"
+
+msgid "Letters"
+msgstr "文字"
+
+msgid "List"
+msgstr "一覧"
+
+msgid "Manual"
+msgstr "マニュアル"
+
+msgid "Minus"
+msgstr "マイナス"
+
+msgid "Move Down"
+msgstr "下へ移動"
+
+msgid "Move Up"
+msgstr "上へ移動"
+
+msgid "Navigation Keys"
+msgstr "ナビゲーションキー"
+
+msgid "No key chosen yet"
+msgstr "キーがまだ選択されていません"
+
+msgid "Nothing has been copied yet. Select items and copy them first."
+msgstr "まだ何もコピーされていません。先に項目を選択してコピーしてください。"
+
+msgid "Num lock"
+msgstr "Num Lock"
+
+msgid "Numbers"
+msgstr "数字"
+
+msgid "Numpad %{key}"
+msgstr "テンキー %{key}"
+
+msgid "Open the file browser again"
+msgstr "ファイルブラウザをもう一度開く"
+
+msgid "Opening the file browser was called off."
+msgstr "ファイルブラウザを開く操作は取り消されました。"
+
+msgid "Opens the account deletion page in your browser, where you can cancel it."
+msgstr "ブラウザでアカウント削除のページを開きます。そこで削除を取り消せます。"
+
+msgid "Option"
+msgstr "Option"
+
+msgid "Page down"
+msgstr "Page Down"
+
+msgid "Page up"
+msgstr "Page Up"
+
+msgid "Paste into the other list to transfer these items."
+msgstr "これらの項目を転送するには、もう一方の一覧に貼り付けてください。"
+
+msgid "Period"
+msgstr "ピリオド"
+
+msgid "Punctuation"
+msgstr "句読点"
+
+msgid "Quote"
+msgstr "引用符"
+
+msgid "Remove from Shortcuts"
+msgstr "ショートカットから削除"
+
+msgid "Right arrow"
+msgstr "右矢印"
+
+msgid "Right bracket"
+msgstr "右角かっこ"
+
+msgid "Select"
+msgstr "選択"
+
+msgid "Selection mode off. Activating a folder opens it."
+msgstr "選択モードがオフです。フォルダを実行すると開きます。"
+
+msgid "Selection mode on. Activating an item selects or deselects it."
+msgstr "選択モードがオンです。項目を実行すると選択または選択解除されます。"
+
+msgid "Semicolon"
+msgstr "セミコロン"
+
+msgid "Send Once"
+msgstr "1 回送信"
+
+msgid "Sent %{combination}"
+msgstr "%{combination}を送信しました"
+
+msgid "Slash"
+msgstr "スラッシュ"
+
+msgid "something already in the copy has the same name"
+msgstr "コピーにすでに含まれているものと同じ名前です"
+
+msgid "Start Selecting"
+msgstr "選択を開始"
+
+msgid "Starting transfer. %{count} items were left out: %{list}"
+msgstr "転送を開始します。%{count} 個の項目が除外されました: %{list}"
+
+msgid "Starting transfer. 1 item was left out: %{list}"
+msgstr "転送を開始します。1 個の項目が除外されました: %{list}"
+
+msgid ""
+"Starting transfer… A file that is only in the cloud will be left out, and "
+"the result will say which."
+msgstr "転送を開始します… クラウドにのみあるファイルは除外され、どのファイルかは結果でお知らせします。"
+
+msgid ""
+"Starting transfer… The remote computer must bring these down from the cloud "
+"first."
+msgstr "転送を開始します… リモートコンピュータは先にこれらをクラウドからダウンロードする必要があります。"
+
+msgid "Stop Selecting"
+msgstr "選択を終了"
+
+msgid "System Commands"
+msgstr "システムコマンド"
+
+msgid "Text Input"
+msgstr "テキスト入力"
+
+msgid "That folder is no longer available. Choose another."
+msgstr "そのフォルダは利用できなくなりました。別のフォルダを選択してください。"
+
+msgid "That is more than %{max} items, which is more than one copy can take."
+msgstr "%{max} 個を超えており、1 回のコピーで扱える数を超えています。"
+
+msgid ""
+"The connection to the remote computer dropped, so the file browser closed. "
+"Open it again once the session is back."
+msgstr "リモートコンピュータとの接続が切れたため、ファイルブラウザを閉じました。セッションが回復したら、もう一度開いてください。"
+
+msgid "The delete may not have finished, and what moved is not known. %{reason}"
+msgstr "削除が完了していない可能性があり、何が移動されたかは不明です。%{reason}"
+
+msgid ""
+"The file browser did not open: it was called off, or file browsing is "
+"turned off on the remote computer."
+msgstr "ファイルブラウザは開きませんでした。取り消されたか、リモートコンピュータでファイルの閲覧がオフになっています。"
+
+msgid "the folder could not be read"
+msgstr "フォルダを読み取れませんでした"
+
+msgid "the group is already as large as it may be"
+msgstr "グループはすでに上限の大きさです"
+
+msgid "the name has a character a path cannot hold"
+msgstr "名前にパスで使用できない文字が含まれています"
+
+msgid "the name has a control character"
+msgstr "名前に制御文字が含まれています"
+
+msgid "the name is empty"
+msgstr "名前が空です"
+
+msgid "the name is reserved"
+msgstr "名前が予約されています"
+
+msgid "the name is too long"
+msgstr "名前が長すぎます"
+
+msgid "the path is too long"
+msgstr "パスが長すぎます"
+
+msgid ""
+"The remote computer is showing a secure screen, such as a password prompt, "
+"so the file browser closed. Open it again once that screen has gone."
+msgstr "リモートコンピュータがパスワード入力などのセキュリティ画面を表示しているため、ファイルブラウザを閉じました。その画面が消えたら、もう一度開いてください。"
+
+msgid "This Device"
+msgstr "このデバイス"
+
+msgid "Touch Keyboard"
+msgstr "タッチキーボード"
+
+msgid "Transfer complete. %{count} items were left out: %{list}"
+msgstr "転送が完了しました。%{count} 個の項目が除外されました: %{list}"
+
+msgid "Transfer complete. 1 item was left out: %{list}"
+msgstr "転送が完了しました。1 個の項目が除外されました: %{list}"
+
+msgid "Unavailable"
+msgstr "利用不可"
+
+msgid "Up arrow"
+msgstr "上矢印"
+
+msgid "Video walkthrough"
+msgstr "動画ガイド"
+
+msgid "Wait for the rename or delete to finish first."
+msgstr "名前の変更または削除が終わるまでお待ちください。"
+
+msgid "Windows"
+msgstr "Windows"
+

@@ -3891,3 +3891,428 @@ msgstr "%{value} TB"
 msgid "Clear search"
 msgstr "Rensa sökning"
 
+msgid "%{count} items were left out: %{list}"
+msgstr "%{count} objekt utelämnades: %{list}"
+
+msgid "%{count} items were left out: %{names}"
+msgstr "%{count} objekt utelämnades: %{names}"
+
+msgid "%{first} plus %{second}"
+msgstr "%{first} plus %{second}"
+
+msgid "%{message} %{count} items were also left out: %{list}"
+msgstr "%{message} Dessutom utelämnades %{count} objekt: %{list}"
+
+msgid "%{message} 1 item was also left out: %{list}"
+msgstr "%{message} Dessutom utelämnades 1 objekt: %{list}"
+
+msgid "%{name} added to Shortcuts"
+msgstr "%{name} har lagts till i Genvägar"
+
+msgid "%{name} removed from Shortcuts"
+msgstr "%{name} har tagits bort från Genvägar"
+
+msgid "%{position} of %{count}"
+msgstr "%{position} av %{count}"
+
+msgid "1 item was left out: %{list}"
+msgstr "1 objekt utelämnades: %{list}"
+
+msgid "1 item was left out: %{names}"
+msgstr "1 objekt utelämnades: %{names}"
+
+msgid "A drive or volume cannot be deleted."
+msgstr "En enhet eller volym kan inte tas bort."
+
+msgid "Actions"
+msgstr "Åtgärder"
+
+msgid "Add a key from another group to fill this."
+msgstr "Lägg till en tangent från en annan grupp för att fylla den här."
+
+msgid "Add from Files…"
+msgstr "Lägg till från Filer…"
+
+msgid "Add to Shortcuts"
+msgstr "Lägg till i Genvägar"
+
+msgid "Adding it to Shortcuts does not send it."
+msgstr "Att lägga till den i Genvägar skickar den inte."
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "An item cannot go to the Recycle Bin or Trash there."
+msgstr "Där kan ett objekt inte flyttas till papperskorgen."
+
+msgid "another item has the same name"
+msgstr "ett annat objekt har samma namn"
+
+msgid "Applications Key"
+msgstr "Programtangenten"
+
+msgid "Are you sure you don't want to save this shortcut?"
+msgstr "Är du säker på att du inte vill spara den här genvägen?"
+
+msgid "Backslash"
+msgstr "Omvänt snedstreck"
+
+msgid "Backtick"
+msgstr "Grav accent"
+
+msgid "Basic Keys"
+msgstr "Grundtangenter"
+
+msgid "Caps lock"
+msgstr "Caps Lock"
+
+msgid "Choose a folder on this device"
+msgstr "Välj en mapp på den här enheten"
+
+msgid "Choose a folder on this device to copy files into."
+msgstr "Välj en mapp på den här enheten att kopiera filer till."
+
+msgid "Choose modifiers and a key, then send it once or save it."
+msgstr ""
+"Välj modifierare och en tangent, och skicka sedan kombinationen en gång "
+"eller spara den."
+
+msgid "Close touch keyboard"
+msgstr "Stäng pektangentbordet"
+
+msgid "Collapsed"
+msgstr "Komprimerad"
+
+msgid "Combination"
+msgstr "Kombination"
+
+msgid "Comma"
+msgstr "Komma"
+
+msgid ""
+"Copied %{count} items. Move to this device's list and press "
+"%{pasteShortcut} to paste."
+msgstr ""
+"%{count} objekt har kopierats. Gå till den här enhetens lista och tryck på "
+"%{pasteShortcut} för att klistra in."
+
+msgid "Copied %{count} items. Switch to the remote computer's list and paste."
+msgstr "%{count} objekt har kopierats. Byt till fjärrdatorns lista och klistra in."
+
+msgid "Copied %{count} items. Switch to this device's list and paste."
+msgstr ""
+"%{count} objekt har kopierats. Byt till den här enhetens lista och klistra "
+"in."
+
+msgid ""
+"Copied %{name}. Move to this device's list and press %{pasteShortcut} to "
+"paste."
+msgstr ""
+"%{name} har kopierats. Gå till den här enhetens lista och tryck på "
+"%{pasteShortcut} för att klistra in."
+
+msgid "Copied %{name}. Switch to the remote computer's list and paste."
+msgstr "%{name} har kopierats. Byt till fjärrdatorns lista och klistra in."
+
+msgid "Copied %{name}. Switch to this device's list and paste."
+msgstr "%{name} har kopierats. Byt till den här enhetens lista och klistra in."
+
+msgid "Custom Combination"
+msgstr "Anpassad kombination"
+
+msgid "Deleted %{count} items."
+msgstr "%{count} objekt togs bort."
+
+msgid "Deleted %{deleted_count} of %{total_count} items."
+msgstr "%{deleted_count} av %{total_count} objekt togs bort."
+
+msgid "Deleted %{deleted} of %{count} items. The rest were not: %{why}"
+msgstr "%{deleted} av %{count} objekt togs bort. Resten togs inte bort: %{why}"
+
+msgid "Deleted 1 item."
+msgstr "1 objekt togs bort."
+
+msgid "Deselect"
+msgstr "Avmarkera"
+
+msgid "Discard"
+msgstr "Släng"
+
+msgid "Discard this combination?"
+msgstr "Vill du slänga den här kombinationen?"
+
+msgid "Down arrow"
+msgstr "Nedåtpil"
+
+msgid "Equals"
+msgstr "Likhetstecken"
+
+msgid "Expanded"
+msgstr "Expanderad"
+
+msgid "File browser closed"
+msgstr "Filbläddraren stängdes"
+
+msgid ""
+"File browsing was turned off on the remote computer, so the file browser "
+"closed."
+msgstr "Filbläddring stängdes av på fjärrdatorn, så filbläddraren stängdes."
+
+msgid "it could not be read"
+msgstr "det kunde inte läsas"
+
+msgid "it has no usable name"
+msgstr "det har inget användbart namn"
+
+msgid "It has not been sent or saved."
+msgstr "Den har varken skickats eller sparats."
+
+msgid "it is a link"
+msgstr "det är en länk"
+
+msgid "it is nested too deeply"
+msgstr "det är för djupt kapslat"
+
+msgid "Items deleted on this device cannot be recovered."
+msgstr "Objekt som tas bort på den här enheten kan inte återställas."
+
+msgid "its contents could not be read: %{message}"
+msgstr "dess innehåll kunde inte läsas: %{message}"
+
+msgid "its name contains a control character"
+msgstr "namnet innehåller ett styrtecken"
+
+msgid "its name contains a path separator"
+msgstr "namnet innehåller en sökvägsavgränsare"
+
+msgid "its name is too long"
+msgstr "namnet är för långt"
+
+msgid "Keep Editing"
+msgstr "Fortsätt redigera"
+
+msgid "Keys"
+msgstr "Tangenter"
+
+msgid "Left arrow"
+msgstr "Vänsterpil"
+
+msgid "Left bracket"
+msgstr "Vänster hakparentes"
+
+msgid "Letters"
+msgstr "Bokstäver"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Manual"
+msgstr "Handbok"
+
+msgid "Minus"
+msgstr "Minus"
+
+msgid "Move Down"
+msgstr "Flytta ned"
+
+msgid "Move Up"
+msgstr "Flytta upp"
+
+msgid "Navigation Keys"
+msgstr "Navigeringstangenter"
+
+msgid "No key chosen yet"
+msgstr "Ingen tangent har valts ännu"
+
+msgid "Nothing has been copied yet. Select items and copy them first."
+msgstr "Inget har kopierats ännu. Markera objekt och kopiera dem först."
+
+msgid "Num lock"
+msgstr "Num Lock"
+
+msgid "Numbers"
+msgstr "Siffror"
+
+msgid "Numpad %{key}"
+msgstr "Numeriska tangentbordet %{key}"
+
+msgid "Open the file browser again"
+msgstr "Öppna filbläddraren igen"
+
+msgid "Opening the file browser was called off."
+msgstr "Öppnandet av filbläddraren avbröts."
+
+msgid "Opens the account deletion page in your browser, where you can cancel it."
+msgstr ""
+"Öppnar sidan för borttagning av kontot i din webbläsare, där du kan avbryta "
+"den."
+
+msgid "Option"
+msgstr "Option"
+
+msgid "Page down"
+msgstr "Page Down"
+
+msgid "Page up"
+msgstr "Page Up"
+
+msgid "Paste into the other list to transfer these items."
+msgstr "Klistra in i den andra listan för att överföra de här objekten."
+
+msgid "Period"
+msgstr "Punkt"
+
+msgid "Punctuation"
+msgstr "Skiljetecken"
+
+msgid "Quote"
+msgstr "Citattecken"
+
+msgid "Remove from Shortcuts"
+msgstr "Ta bort från Genvägar"
+
+msgid "Right arrow"
+msgstr "Högerpil"
+
+msgid "Right bracket"
+msgstr "Höger hakparentes"
+
+msgid "Select"
+msgstr "Markera"
+
+msgid "Selection mode off. Activating a folder opens it."
+msgstr "Markeringsläget är av. När en mapp aktiveras öppnas den."
+
+msgid "Selection mode on. Activating an item selects or deselects it."
+msgstr ""
+"Markeringsläget är på. När ett objekt aktiveras markeras eller avmarkeras "
+"det."
+
+msgid "Semicolon"
+msgstr "Semikolon"
+
+msgid "Send Once"
+msgstr "Skicka en gång"
+
+msgid "Sent %{combination}"
+msgstr "%{combination} skickades"
+
+msgid "Slash"
+msgstr "Snedstreck"
+
+msgid "something already in the copy has the same name"
+msgstr "något som redan finns i kopian har samma namn"
+
+msgid "Start Selecting"
+msgstr "Börja markera"
+
+msgid "Starting transfer. %{count} items were left out: %{list}"
+msgstr "Överföringen påbörjas. %{count} objekt utelämnades: %{list}"
+
+msgid "Starting transfer. 1 item was left out: %{list}"
+msgstr "Överföringen påbörjas. 1 objekt utelämnades: %{list}"
+
+msgid ""
+"Starting transfer… A file that is only in the cloud will be left out, and "
+"the result will say which."
+msgstr ""
+"Överföringen påbörjas… En fil som bara finns i molnet utelämnas, och "
+"resultatet anger vilken."
+
+msgid ""
+"Starting transfer… The remote computer must bring these down from the cloud "
+"first."
+msgstr "Överföringen påbörjas… Fjärrdatorn måste först hämta dem från molnet."
+
+msgid "Stop Selecting"
+msgstr "Sluta markera"
+
+msgid "System Commands"
+msgstr "Systemkommandon"
+
+msgid "Text Input"
+msgstr "Textinmatning"
+
+msgid "That folder is no longer available. Choose another."
+msgstr "Den mappen är inte längre tillgänglig. Välj en annan."
+
+msgid "That is more than %{max} items, which is more than one copy can take."
+msgstr "Det är fler än %{max} objekt, vilket är fler än en kopiering kan ta."
+
+msgid ""
+"The connection to the remote computer dropped, so the file browser closed. "
+"Open it again once the session is back."
+msgstr ""
+"Anslutningen till fjärrdatorn bröts, så filbläddraren stängdes. Öppna den "
+"igen när sessionen är tillbaka."
+
+msgid "The delete may not have finished, and what moved is not known. %{reason}"
+msgstr ""
+"Borttagningen kanske inte blev klar, och det är inte känt vad som "
+"flyttades. %{reason}"
+
+msgid ""
+"The file browser did not open: it was called off, or file browsing is "
+"turned off on the remote computer."
+msgstr ""
+"Filbläddraren öppnades inte: öppnandet avbröts, eller så är filbläddring "
+"avstängd på fjärrdatorn."
+
+msgid "the folder could not be read"
+msgstr "mappen kunde inte läsas"
+
+msgid "the group is already as large as it may be"
+msgstr "gruppen är redan så stor som den får vara"
+
+msgid "the name has a character a path cannot hold"
+msgstr "namnet innehåller ett tecken som inte får finnas i en sökväg"
+
+msgid "the name has a control character"
+msgstr "namnet innehåller ett styrtecken"
+
+msgid "the name is empty"
+msgstr "namnet är tomt"
+
+msgid "the name is reserved"
+msgstr "namnet är reserverat"
+
+msgid "the name is too long"
+msgstr "namnet är för långt"
+
+msgid "the path is too long"
+msgstr "sökvägen är för lång"
+
+msgid ""
+"The remote computer is showing a secure screen, such as a password prompt, "
+"so the file browser closed. Open it again once that screen has gone."
+msgstr ""
+"Fjärrdatorn visar en säker skärm, till exempel en lösenordsfråga, så "
+"filbläddraren stängdes. Öppna den igen när den skärmen har försvunnit."
+
+msgid "This Device"
+msgstr "Den här enheten"
+
+msgid "Touch Keyboard"
+msgstr "Pektangentbord"
+
+msgid "Transfer complete. %{count} items were left out: %{list}"
+msgstr "Överföringen är klar. %{count} objekt utelämnades: %{list}"
+
+msgid "Transfer complete. 1 item was left out: %{list}"
+msgstr "Överföringen är klar. 1 objekt utelämnades: %{list}"
+
+msgid "Unavailable"
+msgstr "Inte tillgänglig"
+
+msgid "Up arrow"
+msgstr "Uppåtpil"
+
+msgid "Video walkthrough"
+msgstr "Videogenomgång"
+
+msgid "Wait for the rename or delete to finish first."
+msgstr "Vänta tills namnbytet eller borttagningen är klar."
+
+msgid "Windows"
+msgstr "Windows"
+

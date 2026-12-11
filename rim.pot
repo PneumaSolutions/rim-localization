@@ -3160,3 +3160,406 @@ msgstr ""
 
 msgid "Clear search"
 msgstr ""
+
+msgid "%{count} items were left out: %{list}"
+msgstr ""
+
+msgid "%{count} items were left out: %{names}"
+msgstr ""
+
+msgid "%{first} plus %{second}"
+msgstr ""
+
+msgid "%{message} %{count} items were also left out: %{list}"
+msgstr ""
+
+msgid "%{message} 1 item was also left out: %{list}"
+msgstr ""
+
+msgid "%{name} added to Shortcuts"
+msgstr ""
+
+msgid "%{name} removed from Shortcuts"
+msgstr ""
+
+msgid "%{position} of %{count}"
+msgstr ""
+
+msgid "1 item was left out: %{list}"
+msgstr ""
+
+msgid "1 item was left out: %{names}"
+msgstr ""
+
+msgid "A drive or volume cannot be deleted."
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Add a key from another group to fill this."
+msgstr ""
+
+msgid "Add from Files…"
+msgstr ""
+
+msgid "Add to Shortcuts"
+msgstr ""
+
+msgid "Adding it to Shortcuts does not send it."
+msgstr ""
+
+msgid "Alt"
+msgstr ""
+
+msgid "An item cannot go to the Recycle Bin or Trash there."
+msgstr ""
+
+msgid "another item has the same name"
+msgstr ""
+
+msgid "Applications Key"
+msgstr ""
+
+msgid "Are you sure you don't want to save this shortcut?"
+msgstr ""
+
+msgid "Backslash"
+msgstr ""
+
+msgid "Backtick"
+msgstr ""
+
+msgid "Basic Keys"
+msgstr ""
+
+msgid "Caps lock"
+msgstr ""
+
+msgid "Choose a folder on this device"
+msgstr ""
+
+msgid "Choose a folder on this device to copy files into."
+msgstr ""
+
+msgid "Choose modifiers and a key, then send it once or save it."
+msgstr ""
+
+msgid "Close touch keyboard"
+msgstr ""
+
+msgid "Collapsed"
+msgstr ""
+
+msgid "Combination"
+msgstr ""
+
+msgid "Comma"
+msgstr ""
+
+msgid ""
+"Copied %{count} items. Move to this device's list and press "
+"%{pasteShortcut} to paste."
+msgstr ""
+
+msgid "Copied %{count} items. Switch to the remote computer's list and paste."
+msgstr ""
+
+msgid "Copied %{count} items. Switch to this device's list and paste."
+msgstr ""
+
+msgid ""
+"Copied %{name}. Move to this device's list and press %{pasteShortcut} to "
+"paste."
+msgstr ""
+
+msgid "Copied %{name}. Switch to the remote computer's list and paste."
+msgstr ""
+
+msgid "Copied %{name}. Switch to this device's list and paste."
+msgstr ""
+
+msgid "Custom Combination"
+msgstr ""
+
+msgid "Deleted %{count} items."
+msgstr ""
+
+msgid "Deleted %{deleted_count} of %{total_count} items."
+msgstr ""
+
+msgid "Deleted %{deleted} of %{count} items. The rest were not: %{why}"
+msgstr ""
+
+msgid "Deleted 1 item."
+msgstr ""
+
+msgid "Deselect"
+msgstr ""
+
+msgid "Discard"
+msgstr ""
+
+msgid "Discard this combination?"
+msgstr ""
+
+msgid "Down arrow"
+msgstr ""
+
+msgid "Equals"
+msgstr ""
+
+msgid "Expanded"
+msgstr ""
+
+msgid "File browser closed"
+msgstr ""
+
+msgid ""
+"File browsing was turned off on the remote computer, so the file browser "
+"closed."
+msgstr ""
+
+msgid "it could not be read"
+msgstr ""
+
+msgid "it has no usable name"
+msgstr ""
+
+msgid "It has not been sent or saved."
+msgstr ""
+
+msgid "it is a link"
+msgstr ""
+
+msgid "it is nested too deeply"
+msgstr ""
+
+msgid "Items deleted on this device cannot be recovered."
+msgstr ""
+
+msgid "its contents could not be read: %{message}"
+msgstr ""
+
+msgid "its name contains a control character"
+msgstr ""
+
+msgid "its name contains a path separator"
+msgstr ""
+
+msgid "its name is too long"
+msgstr ""
+
+msgid "Keep Editing"
+msgstr ""
+
+msgid "Keys"
+msgstr ""
+
+msgid "Left arrow"
+msgstr ""
+
+msgid "Left bracket"
+msgstr ""
+
+msgid "Letters"
+msgstr ""
+
+msgid "List"
+msgstr ""
+
+msgid "Manual"
+msgstr ""
+
+msgid "Minus"
+msgstr ""
+
+msgid "Move Down"
+msgstr ""
+
+msgid "Move Up"
+msgstr ""
+
+msgid "Navigation Keys"
+msgstr ""
+
+msgid "No key chosen yet"
+msgstr ""
+
+msgid "Nothing has been copied yet. Select items and copy them first."
+msgstr ""
+
+msgid "Num lock"
+msgstr ""
+
+msgid "Numbers"
+msgstr ""
+
+msgid "Numpad %{key}"
+msgstr ""
+
+msgid "Open the file browser again"
+msgstr ""
+
+msgid "Opening the file browser was called off."
+msgstr ""
+
+msgid "Opens the account deletion page in your browser, where you can cancel it."
+msgstr ""
+
+msgid "Option"
+msgstr ""
+
+msgid "Page down"
+msgstr ""
+
+msgid "Page up"
+msgstr ""
+
+msgid "Paste into the other list to transfer these items."
+msgstr ""
+
+msgid "Period"
+msgstr ""
+
+msgid "Punctuation"
+msgstr ""
+
+msgid "Quote"
+msgstr ""
+
+msgid "Remove from Shortcuts"
+msgstr ""
+
+msgid "Right arrow"
+msgstr ""
+
+msgid "Right bracket"
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Selection mode off. Activating a folder opens it."
+msgstr ""
+
+msgid "Selection mode on. Activating an item selects or deselects it."
+msgstr ""
+
+msgid "Semicolon"
+msgstr ""
+
+msgid "Send Once"
+msgstr ""
+
+msgid "Sent %{combination}"
+msgstr ""
+
+msgid "Slash"
+msgstr ""
+
+msgid "something already in the copy has the same name"
+msgstr ""
+
+msgid "Start Selecting"
+msgstr ""
+
+msgid "Starting transfer. %{count} items were left out: %{list}"
+msgstr ""
+
+msgid "Starting transfer. 1 item was left out: %{list}"
+msgstr ""
+
+msgid ""
+"Starting transfer… A file that is only in the cloud will be left out, and "
+"the result will say which."
+msgstr ""
+
+msgid ""
+"Starting transfer… The remote computer must bring these down from the cloud "
+"first."
+msgstr ""
+
+msgid "Stop Selecting"
+msgstr ""
+
+msgid "System Commands"
+msgstr ""
+
+msgid "Text Input"
+msgstr ""
+
+msgid "That folder is no longer available. Choose another."
+msgstr ""
+
+msgid "That is more than %{max} items, which is more than one copy can take."
+msgstr ""
+
+msgid ""
+"The connection to the remote computer dropped, so the file browser closed. "
+"Open it again once the session is back."
+msgstr ""
+
+msgid "The delete may not have finished, and what moved is not known. %{reason}"
+msgstr ""
+
+msgid ""
+"The file browser did not open: it was called off, or file browsing is "
+"turned off on the remote computer."
+msgstr ""
+
+msgid "the folder could not be read"
+msgstr ""
+
+msgid "the group is already as large as it may be"
+msgstr ""
+
+msgid "the name has a character a path cannot hold"
+msgstr ""
+
+msgid "the name has a control character"
+msgstr ""
+
+msgid "the name is empty"
+msgstr ""
+
+msgid "the name is reserved"
+msgstr ""
+
+msgid "the name is too long"
+msgstr ""
+
+msgid "the path is too long"
+msgstr ""
+
+msgid ""
+"The remote computer is showing a secure screen, such as a password prompt, "
+"so the file browser closed. Open it again once that screen has gone."
+msgstr ""
+
+msgid "This Device"
+msgstr ""
+
+msgid "Touch Keyboard"
+msgstr ""
+
+msgid "Transfer complete. %{count} items were left out: %{list}"
+msgstr ""
+
+msgid "Transfer complete. 1 item was left out: %{list}"
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Up arrow"
+msgstr ""
+
+msgid "Video walkthrough"
+msgstr ""
+
+msgid "Wait for the rename or delete to finish first."
+msgstr ""
+
+msgid "Windows"
+msgstr ""

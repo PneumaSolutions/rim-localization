@@ -3934,3 +3934,427 @@ msgstr "%{value} TB"
 msgid "Clear search"
 msgstr "Limpar pesquisa"
 
+msgid "%{count} items were left out: %{list}"
+msgstr "%{count} itens foram deixados de fora: %{list}"
+
+msgid "%{count} items were left out: %{names}"
+msgstr "%{count} itens foram deixados de fora: %{names}"
+
+msgid "%{first} plus %{second}"
+msgstr "%{first} mais %{second}"
+
+msgid "%{message} %{count} items were also left out: %{list}"
+msgstr "%{message} %{count} itens também foram deixados de fora: %{list}"
+
+msgid "%{message} 1 item was also left out: %{list}"
+msgstr "%{message} 1 item também foi deixado de fora: %{list}"
+
+msgid "%{name} added to Shortcuts"
+msgstr "%{name} adicionado aos Atalhos"
+
+msgid "%{name} removed from Shortcuts"
+msgstr "%{name} removido dos Atalhos"
+
+msgid "%{position} of %{count}"
+msgstr "%{position} de %{count}"
+
+msgid "1 item was left out: %{list}"
+msgstr "1 item foi deixado de fora: %{list}"
+
+msgid "1 item was left out: %{names}"
+msgstr "1 item foi deixado de fora: %{names}"
+
+msgid "A drive or volume cannot be deleted."
+msgstr "Não é possível excluir uma unidade ou um volume."
+
+msgid "Actions"
+msgstr "Ações"
+
+msgid "Add a key from another group to fill this."
+msgstr "Adicione uma tecla de outro grupo para preenchê-lo."
+
+msgid "Add from Files…"
+msgstr "Adicionar de Arquivos…"
+
+msgid "Add to Shortcuts"
+msgstr "Adicionar aos Atalhos"
+
+msgid "Adding it to Shortcuts does not send it."
+msgstr "Adicioná-la aos Atalhos não a envia."
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "An item cannot go to the Recycle Bin or Trash there."
+msgstr "Lá, um item não pode ir para a Lixeira."
+
+msgid "another item has the same name"
+msgstr "outro item tem o mesmo nome"
+
+msgid "Applications Key"
+msgstr "Tecla Aplicativos"
+
+msgid "Are you sure you don't want to save this shortcut?"
+msgstr "Tem certeza de que não quer salvar este atalho?"
+
+msgid "Backslash"
+msgstr "Barra invertida"
+
+msgid "Backtick"
+msgstr "Acento grave"
+
+msgid "Basic Keys"
+msgstr "Teclas básicas"
+
+msgid "Caps lock"
+msgstr "Caps Lock"
+
+msgid "Choose a folder on this device"
+msgstr "Escolher uma pasta neste dispositivo"
+
+msgid "Choose a folder on this device to copy files into."
+msgstr "Escolha uma pasta neste dispositivo para a qual copiar os arquivos."
+
+msgid "Choose modifiers and a key, then send it once or save it."
+msgstr ""
+"Escolha os modificadores e uma tecla e, em seguida, envie a combinação uma "
+"vez ou salve-a."
+
+msgid "Close touch keyboard"
+msgstr "Fechar o teclado de toque"
+
+msgid "Collapsed"
+msgstr "Recolhido"
+
+msgid "Combination"
+msgstr "Combinação"
+
+msgid "Comma"
+msgstr "Vírgula"
+
+msgid ""
+"Copied %{count} items. Move to this device's list and press "
+"%{pasteShortcut} to paste."
+msgstr ""
+"%{count} itens copiados. Vá até a lista deste dispositivo e pressione "
+"%{pasteShortcut} para colar."
+
+msgid "Copied %{count} items. Switch to the remote computer's list and paste."
+msgstr "%{count} itens copiados. Mude para a lista do computador remoto e cole."
+
+msgid "Copied %{count} items. Switch to this device's list and paste."
+msgstr "%{count} itens copiados. Mude para a lista deste dispositivo e cole."
+
+msgid ""
+"Copied %{name}. Move to this device's list and press %{pasteShortcut} to "
+"paste."
+msgstr ""
+"%{name} copiado. Vá até a lista deste dispositivo e pressione "
+"%{pasteShortcut} para colar."
+
+msgid "Copied %{name}. Switch to the remote computer's list and paste."
+msgstr "%{name} copiado. Mude para a lista do computador remoto e cole."
+
+msgid "Copied %{name}. Switch to this device's list and paste."
+msgstr "%{name} copiado. Mude para a lista deste dispositivo e cole."
+
+msgid "Custom Combination"
+msgstr "Combinação personalizada"
+
+msgid "Deleted %{count} items."
+msgstr "%{count} itens excluídos."
+
+msgid "Deleted %{deleted_count} of %{total_count} items."
+msgstr "%{deleted_count} de %{total_count} itens excluídos."
+
+msgid "Deleted %{deleted} of %{count} items. The rest were not: %{why}"
+msgstr "%{deleted} de %{count} itens excluídos. Os demais não foram: %{why}"
+
+msgid "Deleted 1 item."
+msgstr "1 item excluído."
+
+msgid "Deselect"
+msgstr "Desmarcar"
+
+msgid "Discard"
+msgstr "Descartar"
+
+msgid "Discard this combination?"
+msgstr "Descartar esta combinação?"
+
+msgid "Down arrow"
+msgstr "Seta para baixo"
+
+msgid "Equals"
+msgstr "Igual"
+
+msgid "Expanded"
+msgstr "Expandido"
+
+msgid "File browser closed"
+msgstr "Navegador de arquivos fechado"
+
+msgid ""
+"File browsing was turned off on the remote computer, so the file browser "
+"closed."
+msgstr ""
+"A navegação de arquivos foi desativada no computador remoto, por isso o "
+"navegador de arquivos foi fechado."
+
+msgid "it could not be read"
+msgstr "não foi possível lê-lo"
+
+msgid "it has no usable name"
+msgstr "não tem um nome utilizável"
+
+msgid "It has not been sent or saved."
+msgstr "Ela não foi enviada nem salva."
+
+msgid "it is a link"
+msgstr "é um link"
+
+msgid "it is nested too deeply"
+msgstr "está aninhado em um nível profundo demais"
+
+msgid "Items deleted on this device cannot be recovered."
+msgstr "Os itens excluídos neste dispositivo não podem ser recuperados."
+
+msgid "its contents could not be read: %{message}"
+msgstr "não foi possível ler o conteúdo: %{message}"
+
+msgid "its name contains a control character"
+msgstr "o nome contém um caractere de controle"
+
+msgid "its name contains a path separator"
+msgstr "o nome contém um separador de caminho"
+
+msgid "its name is too long"
+msgstr "o nome é longo demais"
+
+msgid "Keep Editing"
+msgstr "Continuar editando"
+
+msgid "Keys"
+msgstr "Teclas"
+
+msgid "Left arrow"
+msgstr "Seta para a esquerda"
+
+msgid "Left bracket"
+msgstr "Colchete esquerdo"
+
+msgid "Letters"
+msgstr "Letras"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "Minus"
+msgstr "Menos"
+
+msgid "Move Down"
+msgstr "Mover para baixo"
+
+msgid "Move Up"
+msgstr "Mover para cima"
+
+msgid "Navigation Keys"
+msgstr "Teclas de navegação"
+
+msgid "No key chosen yet"
+msgstr "Nenhuma tecla escolhida ainda"
+
+msgid "Nothing has been copied yet. Select items and copy them first."
+msgstr "Nada foi copiado ainda. Selecione os itens e copie-os primeiro."
+
+msgid "Num lock"
+msgstr "Num Lock"
+
+msgid "Numbers"
+msgstr "Números"
+
+msgid "Numpad %{key}"
+msgstr "Teclado numérico %{key}"
+
+msgid "Open the file browser again"
+msgstr "Abrir o navegador de arquivos novamente"
+
+msgid "Opening the file browser was called off."
+msgstr "A abertura do navegador de arquivos foi cancelada."
+
+msgid "Opens the account deletion page in your browser, where you can cancel it."
+msgstr ""
+"Abre no seu navegador a página de exclusão da conta, onde você pode "
+"cancelá-la."
+
+msgid "Option"
+msgstr "Option"
+
+msgid "Page down"
+msgstr "Page Down"
+
+msgid "Page up"
+msgstr "Page Up"
+
+msgid "Paste into the other list to transfer these items."
+msgstr "Cole na outra lista para transferir estes itens."
+
+msgid "Period"
+msgstr "Ponto"
+
+msgid "Punctuation"
+msgstr "Pontuação"
+
+msgid "Quote"
+msgstr "Aspas"
+
+msgid "Remove from Shortcuts"
+msgstr "Remover dos Atalhos"
+
+msgid "Right arrow"
+msgstr "Seta para a direita"
+
+msgid "Right bracket"
+msgstr "Colchete direito"
+
+msgid "Select"
+msgstr "Selecionar"
+
+msgid "Selection mode off. Activating a folder opens it."
+msgstr "Modo de seleção desativado. Ativar uma pasta a abre."
+
+msgid "Selection mode on. Activating an item selects or deselects it."
+msgstr "Modo de seleção ativado. Ativar um item o seleciona ou desmarca."
+
+msgid "Semicolon"
+msgstr "Ponto e vírgula"
+
+msgid "Send Once"
+msgstr "Enviar uma vez"
+
+msgid "Sent %{combination}"
+msgstr "%{combination} enviado"
+
+msgid "Slash"
+msgstr "Barra"
+
+msgid "something already in the copy has the same name"
+msgstr "algo que já está na cópia tem o mesmo nome"
+
+msgid "Start Selecting"
+msgstr "Iniciar seleção"
+
+msgid "Starting transfer. %{count} items were left out: %{list}"
+msgstr "Iniciando a transferência. %{count} itens foram deixados de fora: %{list}"
+
+msgid "Starting transfer. 1 item was left out: %{list}"
+msgstr "Iniciando a transferência. 1 item foi deixado de fora: %{list}"
+
+msgid ""
+"Starting transfer… A file that is only in the cloud will be left out, and "
+"the result will say which."
+msgstr ""
+"Iniciando a transferência… Um arquivo que está apenas na nuvem será deixado "
+"de fora, e o resultado dirá qual."
+
+msgid ""
+"Starting transfer… The remote computer must bring these down from the cloud "
+"first."
+msgstr ""
+"Iniciando a transferência… O computador remoto precisa baixá-los da nuvem "
+"primeiro."
+
+msgid "Stop Selecting"
+msgstr "Parar seleção"
+
+msgid "System Commands"
+msgstr "Comandos do sistema"
+
+msgid "Text Input"
+msgstr "Entrada de texto"
+
+msgid "That folder is no longer available. Choose another."
+msgstr "Essa pasta não está mais disponível. Escolha outra."
+
+msgid "That is more than %{max} items, which is more than one copy can take."
+msgstr "São mais de %{max} itens, mais do que uma única cópia comporta."
+
+msgid ""
+"The connection to the remote computer dropped, so the file browser closed. "
+"Open it again once the session is back."
+msgstr ""
+"A conexão com o computador remoto caiu, por isso o navegador de arquivos "
+"foi fechado. Abra-o novamente quando a sessão voltar."
+
+msgid "The delete may not have finished, and what moved is not known. %{reason}"
+msgstr "A exclusão pode não ter terminado, e não se sabe o que foi movido. %{reason}"
+
+msgid ""
+"The file browser did not open: it was called off, or file browsing is "
+"turned off on the remote computer."
+msgstr ""
+"O navegador de arquivos não abriu: a abertura foi cancelada, ou a navegação "
+"de arquivos está desativada no computador remoto."
+
+msgid "the folder could not be read"
+msgstr "não foi possível ler a pasta"
+
+msgid "the group is already as large as it may be"
+msgstr "o grupo já tem o tamanho máximo permitido"
+
+msgid "the name has a character a path cannot hold"
+msgstr "o nome tem um caractere que um caminho não aceita"
+
+msgid "the name has a control character"
+msgstr "o nome tem um caractere de controle"
+
+msgid "the name is empty"
+msgstr "o nome está vazio"
+
+msgid "the name is reserved"
+msgstr "o nome é reservado"
+
+msgid "the name is too long"
+msgstr "o nome é longo demais"
+
+msgid "the path is too long"
+msgstr "o caminho é longo demais"
+
+msgid ""
+"The remote computer is showing a secure screen, such as a password prompt, "
+"so the file browser closed. Open it again once that screen has gone."
+msgstr ""
+"O computador remoto está mostrando uma tela segura, como uma solicitação de "
+"senha, por isso o navegador de arquivos foi fechado. Abra-o novamente "
+"quando essa tela tiver desaparecido."
+
+msgid "This Device"
+msgstr "Este dispositivo"
+
+msgid "Touch Keyboard"
+msgstr "Teclado de toque"
+
+msgid "Transfer complete. %{count} items were left out: %{list}"
+msgstr "Transferência concluída. %{count} itens foram deixados de fora: %{list}"
+
+msgid "Transfer complete. 1 item was left out: %{list}"
+msgstr "Transferência concluída. 1 item foi deixado de fora: %{list}"
+
+msgid "Unavailable"
+msgstr "Indisponível"
+
+msgid "Up arrow"
+msgstr "Seta para cima"
+
+msgid "Video walkthrough"
+msgstr "Demonstração em vídeo"
+
+msgid "Wait for the rename or delete to finish first."
+msgstr "Aguarde a conclusão da renomeação ou da exclusão primeiro."
+
+msgid "Windows"
+msgstr "Windows"
+
