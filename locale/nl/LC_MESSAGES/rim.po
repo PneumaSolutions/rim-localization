@@ -3967,3 +3967,431 @@ msgstr "%{value} TB"
 msgid "Clear search"
 msgstr "Zoekopdracht wissen"
 
+msgid "%{count} items were left out: %{list}"
+msgstr "%{count} items zijn overgeslagen: %{list}"
+
+msgid "%{count} items were left out: %{names}"
+msgstr "%{count} items zijn overgeslagen: %{names}"
+
+msgid "%{first} plus %{second}"
+msgstr "%{first} plus %{second}"
+
+msgid "%{message} %{count} items were also left out: %{list}"
+msgstr "%{message} Er zijn ook %{count} items overgeslagen: %{list}"
+
+msgid "%{message} 1 item was also left out: %{list}"
+msgstr "%{message} Er is ook 1 item overgeslagen: %{list}"
+
+msgid "%{name} added to Shortcuts"
+msgstr "%{name} toegevoegd aan Snelkoppelingen"
+
+msgid "%{name} removed from Shortcuts"
+msgstr "%{name} verwijderd uit Snelkoppelingen"
+
+msgid "%{position} of %{count}"
+msgstr "%{position} van %{count}"
+
+msgid "1 item was left out: %{list}"
+msgstr "1 item is overgeslagen: %{list}"
+
+msgid "1 item was left out: %{names}"
+msgstr "1 item is overgeslagen: %{names}"
+
+msgid "A drive or volume cannot be deleted."
+msgstr "Een schijf of volume kan niet worden verwijderd."
+
+msgid "Actions"
+msgstr "Acties"
+
+msgid "Add a key from another group to fill this."
+msgstr "Voeg een toets uit een andere groep toe om deze te vullen."
+
+msgid "Add from Files…"
+msgstr "Toevoegen uit Bestanden…"
+
+msgid "Add to Shortcuts"
+msgstr "Toevoegen aan Snelkoppelingen"
+
+msgid "Adding it to Shortcuts does not send it."
+msgstr "Toevoegen aan Snelkoppelingen verzendt deze niet."
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "An item cannot go to the Recycle Bin or Trash there."
+msgstr "Daar kan een item niet naar de Prullenbak worden verplaatst."
+
+msgid "another item has the same name"
+msgstr "een ander item heeft dezelfde naam"
+
+msgid "Applications Key"
+msgstr "Toepassingstoets"
+
+msgid "Are you sure you don't want to save this shortcut?"
+msgstr "Weet u zeker dat u deze snelkoppeling niet wilt opslaan?"
+
+msgid "Backslash"
+msgstr "Backslash"
+
+msgid "Backtick"
+msgstr "Accent grave"
+
+msgid "Basic Keys"
+msgstr "Basistoetsen"
+
+msgid "Caps lock"
+msgstr "Caps Lock"
+
+msgid "Choose a folder on this device"
+msgstr "Kies een map op dit apparaat"
+
+msgid "Choose a folder on this device to copy files into."
+msgstr "Kies een map op dit apparaat om bestanden naartoe te kopiëren."
+
+msgid "Choose modifiers and a key, then send it once or save it."
+msgstr ""
+"Kies speciale toetsen en een toets, en verzend de combinatie dan eenmaal of "
+"sla deze op."
+
+msgid "Close touch keyboard"
+msgstr "Aanraaktoetsenbord sluiten"
+
+msgid "Collapsed"
+msgstr "Samengevouwen"
+
+msgid "Combination"
+msgstr "Combinatie"
+
+msgid "Comma"
+msgstr "Komma"
+
+msgid ""
+"Copied %{count} items. Move to this device's list and press "
+"%{pasteShortcut} to paste."
+msgstr ""
+"%{count} items gekopieerd. Ga naar de lijst van dit apparaat en druk op "
+"%{pasteShortcut} om te plakken."
+
+msgid "Copied %{count} items. Switch to the remote computer's list and paste."
+msgstr ""
+"%{count} items gekopieerd. Ga naar de lijst van de externe computer en plak "
+"ze."
+
+msgid "Copied %{count} items. Switch to this device's list and paste."
+msgstr "%{count} items gekopieerd. Ga naar de lijst van dit apparaat en plak ze."
+
+msgid ""
+"Copied %{name}. Move to this device's list and press %{pasteShortcut} to "
+"paste."
+msgstr ""
+"%{name} gekopieerd. Ga naar de lijst van dit apparaat en druk op "
+"%{pasteShortcut} om te plakken."
+
+msgid "Copied %{name}. Switch to the remote computer's list and paste."
+msgstr "%{name} gekopieerd. Ga naar de lijst van de externe computer en plak."
+
+msgid "Copied %{name}. Switch to this device's list and paste."
+msgstr "%{name} gekopieerd. Ga naar de lijst van dit apparaat en plak."
+
+msgid "Custom Combination"
+msgstr "Aangepaste combinatie"
+
+msgid "Deleted %{count} items."
+msgstr "%{count} items verwijderd."
+
+msgid "Deleted %{deleted_count} of %{total_count} items."
+msgstr "%{deleted_count} van %{total_count} items verwijderd."
+
+msgid "Deleted %{deleted} of %{count} items. The rest were not: %{why}"
+msgstr "%{deleted} van %{count} items verwijderd. De rest niet: %{why}"
+
+msgid "Deleted 1 item."
+msgstr "1 item verwijderd."
+
+msgid "Deselect"
+msgstr "Selectie opheffen"
+
+msgid "Discard"
+msgstr "Verwerpen"
+
+msgid "Discard this combination?"
+msgstr "Deze combinatie verwerpen?"
+
+msgid "Down arrow"
+msgstr "Pijl omlaag"
+
+msgid "Equals"
+msgstr "Isgelijkteken"
+
+msgid "Expanded"
+msgstr "Uitgevouwen"
+
+msgid "File browser closed"
+msgstr "Bestandsbrowser gesloten"
+
+msgid ""
+"File browsing was turned off on the remote computer, so the file browser "
+"closed."
+msgstr ""
+"Bladeren door bestanden is uitgeschakeld op de externe computer, dus de "
+"bestandsbrowser is gesloten."
+
+msgid "it could not be read"
+msgstr "het kon niet worden gelezen"
+
+msgid "it has no usable name"
+msgstr "het heeft geen bruikbare naam"
+
+msgid "It has not been sent or saved."
+msgstr "Deze is niet verzonden of opgeslagen."
+
+msgid "it is a link"
+msgstr "het is een koppeling"
+
+msgid "it is nested too deeply"
+msgstr "het is te diep genest"
+
+msgid "Items deleted on this device cannot be recovered."
+msgstr "Items die op dit apparaat worden verwijderd, kunnen niet worden hersteld."
+
+msgid "its contents could not be read: %{message}"
+msgstr "de inhoud kon niet worden gelezen: %{message}"
+
+msgid "its name contains a control character"
+msgstr "de naam bevat een besturingsteken"
+
+msgid "its name contains a path separator"
+msgstr "de naam bevat een padscheidingsteken"
+
+msgid "its name is too long"
+msgstr "de naam is te lang"
+
+msgid "Keep Editing"
+msgstr "Verder bewerken"
+
+msgid "Keys"
+msgstr "Toetsen"
+
+msgid "Left arrow"
+msgstr "Pijl links"
+
+msgid "Left bracket"
+msgstr "Vierkante haak openen"
+
+msgid "Letters"
+msgstr "Letters"
+
+msgid "List"
+msgstr "Lijst"
+
+msgid "Manual"
+msgstr "Handleiding"
+
+msgid "Minus"
+msgstr "Minteken"
+
+msgid "Move Down"
+msgstr "Omlaag verplaatsen"
+
+msgid "Move Up"
+msgstr "Omhoog verplaatsen"
+
+msgid "Navigation Keys"
+msgstr "Navigatietoetsen"
+
+msgid "No key chosen yet"
+msgstr "Nog geen toets gekozen"
+
+msgid "Nothing has been copied yet. Select items and copy them first."
+msgstr "Er is nog niets gekopieerd. Selecteer eerst items en kopieer ze."
+
+msgid "Num lock"
+msgstr "Num Lock"
+
+msgid "Numbers"
+msgstr "Cijfers"
+
+msgid "Numpad %{key}"
+msgstr "Numeriek toetsenblok %{key}"
+
+msgid "Open the file browser again"
+msgstr "De bestandsbrowser opnieuw openen"
+
+msgid "Opening the file browser was called off."
+msgstr "Het openen van de bestandsbrowser is afgebroken."
+
+msgid "Opens the account deletion page in your browser, where you can cancel it."
+msgstr ""
+"Opent de pagina voor accountverwijdering in uw browser, waar u deze kunt "
+"annuleren."
+
+msgid "Option"
+msgstr "Option"
+
+msgid "Page down"
+msgstr "Page Down"
+
+msgid "Page up"
+msgstr "Page Up"
+
+msgid "Paste into the other list to transfer these items."
+msgstr "Plak in de andere lijst om deze items over te dragen."
+
+msgid "Period"
+msgstr "Punt"
+
+msgid "Punctuation"
+msgstr "Leestekens"
+
+msgid "Quote"
+msgstr "Aanhalingsteken"
+
+msgid "Remove from Shortcuts"
+msgstr "Verwijderen uit Snelkoppelingen"
+
+msgid "Right arrow"
+msgstr "Pijl rechts"
+
+msgid "Right bracket"
+msgstr "Vierkante haak sluiten"
+
+msgid "Select"
+msgstr "Selecteren"
+
+msgid "Selection mode off. Activating a folder opens it."
+msgstr "Selectiemodus uit. Een map activeren opent deze."
+
+msgid "Selection mode on. Activating an item selects or deselects it."
+msgstr "Selectiemodus aan. Een item activeren selecteert het of heft de selectie op."
+
+msgid "Semicolon"
+msgstr "Puntkomma"
+
+msgid "Send Once"
+msgstr "Eenmaal verzenden"
+
+msgid "Sent %{combination}"
+msgstr "%{combination} verzonden"
+
+msgid "Slash"
+msgstr "Schuine streep"
+
+msgid "something already in the copy has the same name"
+msgstr "iets wat al in de kopie zit, heeft dezelfde naam"
+
+msgid "Start Selecting"
+msgstr "Selecteren starten"
+
+msgid "Starting transfer. %{count} items were left out: %{list}"
+msgstr "Overdracht wordt gestart. %{count} items zijn overgeslagen: %{list}"
+
+msgid "Starting transfer. 1 item was left out: %{list}"
+msgstr "Overdracht wordt gestart. 1 item is overgeslagen: %{list}"
+
+msgid ""
+"Starting transfer… A file that is only in the cloud will be left out, and "
+"the result will say which."
+msgstr ""
+"Overdracht wordt gestart… Een bestand dat alleen in de cloud staat, wordt "
+"overgeslagen, en het resultaat meldt welk bestand dat is."
+
+msgid ""
+"Starting transfer… The remote computer must bring these down from the cloud "
+"first."
+msgstr ""
+"Overdracht wordt gestart… De externe computer moet deze eerst uit de cloud "
+"downloaden."
+
+msgid "Stop Selecting"
+msgstr "Selecteren stoppen"
+
+msgid "System Commands"
+msgstr "Systeemopdrachten"
+
+msgid "Text Input"
+msgstr "Tekstinvoer"
+
+msgid "That folder is no longer available. Choose another."
+msgstr "Die map is niet meer beschikbaar. Kies een andere."
+
+msgid "That is more than %{max} items, which is more than one copy can take."
+msgstr "Dat zijn meer dan %{max} items, meer dan één kopie kan bevatten."
+
+msgid ""
+"The connection to the remote computer dropped, so the file browser closed. "
+"Open it again once the session is back."
+msgstr ""
+"De verbinding met de externe computer is verbroken, dus de bestandsbrowser "
+"is gesloten. Open deze opnieuw zodra de sessie is hersteld."
+
+msgid "The delete may not have finished, and what moved is not known. %{reason}"
+msgstr ""
+"Het verwijderen is mogelijk niet voltooid, en het is niet bekend wat er is "
+"verplaatst. %{reason}"
+
+msgid ""
+"The file browser did not open: it was called off, or file browsing is "
+"turned off on the remote computer."
+msgstr ""
+"De bestandsbrowser is niet geopend: het openen is afgebroken, of bladeren "
+"door bestanden is uitgeschakeld op de externe computer."
+
+msgid "the folder could not be read"
+msgstr "de map kon niet worden gelezen"
+
+msgid "the group is already as large as it may be"
+msgstr "de groep is al zo groot als is toegestaan"
+
+msgid "the name has a character a path cannot hold"
+msgstr "de naam bevat een teken dat niet in een pad mag voorkomen"
+
+msgid "the name has a control character"
+msgstr "de naam bevat een besturingsteken"
+
+msgid "the name is empty"
+msgstr "de naam is leeg"
+
+msgid "the name is reserved"
+msgstr "de naam is gereserveerd"
+
+msgid "the name is too long"
+msgstr "de naam is te lang"
+
+msgid "the path is too long"
+msgstr "het pad is te lang"
+
+msgid ""
+"The remote computer is showing a secure screen, such as a password prompt, "
+"so the file browser closed. Open it again once that screen has gone."
+msgstr ""
+"De externe computer toont een beveiligd scherm, zoals een wachtwoordvraag, "
+"dus de bestandsbrowser is gesloten. Open deze opnieuw zodra dat scherm is "
+"verdwenen."
+
+msgid "This Device"
+msgstr "Dit apparaat"
+
+msgid "Touch Keyboard"
+msgstr "Aanraaktoetsenbord"
+
+msgid "Transfer complete. %{count} items were left out: %{list}"
+msgstr "Overdracht voltooid. %{count} items zijn overgeslagen: %{list}"
+
+msgid "Transfer complete. 1 item was left out: %{list}"
+msgstr "Overdracht voltooid. 1 item is overgeslagen: %{list}"
+
+msgid "Unavailable"
+msgstr "Niet beschikbaar"
+
+msgid "Up arrow"
+msgstr "Pijl omhoog"
+
+msgid "Video walkthrough"
+msgstr "Videorondleiding"
+
+msgid "Wait for the rename or delete to finish first."
+msgstr "Wacht eerst tot het hernoemen of verwijderen is voltooid."
+
+msgid "Windows"
+msgstr "Windows"
+
